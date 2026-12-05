@@ -12,9 +12,6 @@ An AI content and visibility platform for small businesses: blog posts, social p
 - **Shipping:** AI coding agents build features in parallel; every change passes tests, security scans and a staging check before it reaches production
 - **Infra:** Google Cloud Run, Cloud SQL, Next.js on Vercel
 
-### [GoVault](https://github.com/himalaya6/govault)
-A distributed key-value store in Go: consistent-hashing sharding, Raft leader election, leader-follower replication, TTL and append-only persistence.
-
 ## 🛠️ Tools I use
 
 Go · TypeScript · Next.js · PostgreSQL · Google Cloud · Docker · LLM APIs · AI agents and evals
