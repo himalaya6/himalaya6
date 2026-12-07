@@ -2,10 +2,10 @@
 
 # Hi, I'm Himalaya 👋
 
-### Lead Software Engineer · I build AI products people actually use
+### Lead Software Engineer · 8 years of experience
 
 Building **[Beaglei](https://beaglei.com)** (AI content and search visibility for small businesses) and **[HushBadger](https://hushbadger.com)** (free crypto-scam checker).<br>
-Based in Canada 🇨🇦 · shipping with AI agents, guarded by tests and evals.
+Based in Canada 🇨🇦
 
 <a href="https://beaglei.com"><img src="https://img.shields.io/badge/Beaglei-live-F5B700?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Beaglei"></a>
 <a href="https://hushbadger.com"><img src="https://img.shields.io/badge/HushBadger-live-7C5CFF?style=for-the-badge&logo=shield&logoColor=white" alt="HushBadger"></a>
