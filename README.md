@@ -32,7 +32,7 @@ AI content and visibility for small businesses: blogs, social posts and carousel
 - 🧱 **Go + Postgres**, clean layers (domain → ports → services → adapters)
 - 🤖 **Multi-model AI** with fallback, output checks and an eval suite before any model switch
 - 🛡️ Every change passes **tests, security scans and staging** before production
-- ☁️ Cloud Run · Cloud SQL · Next.js on Vercel
+- ☁️ Google Cloud Run · Cloud SQL
 
 </td>
 <td width="50%" valign="top">
@@ -45,7 +45,7 @@ Check an address, link, message or wallet pop-up **before you sign or send**. **
 - 🔍 Signature and transaction decoders, phishing and scam message checks
 - ⛓️ Wallet health, approvals, address poisoning and drain explainer on **9 networks**, including Ethereum, Solana, Bitcoin and Tron
 - 🧑‍💻 Dev tools: signature verifier, raw tx and event log decoders
-- ⚡ Astro + Preact · Cloudflare Worker proxy with caching and fallback
+- ⚡ Cloudflare Workers proxy with caching and provider fallback
 
 </td>
 </tr>
@@ -55,9 +55,6 @@ Check an address, link, message or wallet pop-up **before you sign or send**. **
 
 <p>
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
 <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
