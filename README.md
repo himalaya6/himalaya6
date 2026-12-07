@@ -10,6 +10,7 @@ Based in Canada 🇨🇦 · shipping with AI agents, guarded by tests and evals.
 <a href="https://beaglei.com"><img src="https://img.shields.io/badge/BeagleI-live-F5B700?style=for-the-badge&logo=googlechrome&logoColor=black" alt="BeagleI"></a>
 <a href="https://hushbadger.com"><img src="https://img.shields.io/badge/HushBadger-live-7C5CFF?style=for-the-badge&logo=shield&logoColor=white" alt="HushBadger"></a>
 <a href="https://x.com/hdhanera"><img src="https://img.shields.io/badge/@hdhanera-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @hdhanera"></a>
+<a href="https://www.linkedin.com/in/himalaya-dhanera-516b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
 
@@ -72,4 +73,4 @@ Check an address, link, message or wallet pop-up **before you sign or send**. **
 
 ## 📫 Say hi
 
-[beaglei.com](https://beaglei.com) · [hushbadger.com](https://hushbadger.com) · [X @hdhanera](https://x.com/hdhanera)
+[beaglei.com](https://beaglei.com) · [hushbadger.com](https://hushbadger.com) · [X @hdhanera](https://x.com/hdhanera) · [LinkedIn](https://www.linkedin.com/in/himalaya-dhanera-516b8)
