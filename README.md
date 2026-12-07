@@ -24,6 +24,8 @@ Based in Canada 🇨🇦 · shipping with AI agents, guarded by tests and evals.
 <a href="https://beaglei.com"><img src="https://beaglei.com/static/og.png" alt="BeagleI" width="100%"></a>
 
 ### [BeagleI](https://beaglei.com)
+*🐶 Created for my dog, Dexter.*
+
 AI content and visibility for small businesses: blogs, social posts and carousels in **7 languages**, SEO and AI-search visibility checks, publishing to WordPress and social.
 
 - 🧱 **Go + Postgres**, clean layers (domain → ports → services → adapters)
