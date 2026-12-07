@@ -1,31 +1,73 @@
-# Hi, I'm Himalaya Dhanera 👋
+<div align="center">
 
-**Lead Software Engineer** building AI products that real businesses use. Based in Canada.
+# Hi, I'm Himalaya 👋
+
+### Lead Software Engineer · I build AI products people actually use
+
+Building **[BeagleI](https://beaglei.com)** (AI content and search visibility for small businesses) and **[HushBadger](https://hushbadger.com)** (free crypto-scam checker).<br>
+Based in Canada 🇨🇦 · shipping with AI agents, guarded by tests and evals.
+
+<a href="https://beaglei.com"><img src="https://img.shields.io/badge/BeagleI-live-F5B700?style=for-the-badge&logo=googlechrome&logoColor=black" alt="BeagleI"></a>
+<a href="https://hushbadger.com"><img src="https://img.shields.io/badge/HushBadger-live-7C5CFF?style=for-the-badge&logo=shield&logoColor=white" alt="HushBadger"></a>
+<a href="https://x.com/hdhanera"><img src="https://img.shields.io/badge/@hdhanera-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @hdhanera"></a>
+
+</div>
+
+---
 
 ## 🚀 What I'm building
 
-### [BeagleI](https://beaglei.com)
-An AI content and visibility platform for small businesses: blog posts, social posts and carousels in 7 languages, SEO and AI-search visibility checks, and publishing to WordPress and social channels.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **Backend:** Go, Postgres, clean layered architecture (domain → ports → services → adapters)
-- **AI:** multi-provider routing with fallback, output validation, and an evaluation suite that compares models before any switch
-- **Shipping:** AI coding agents build features in parallel; every change passes tests, security scans and a staging check before it reaches production
-- **Infra:** Google Cloud Run, Cloud SQL, Next.js on Vercel
+<a href="https://beaglei.com"><img src="https://beaglei.com/static/og.png" alt="BeagleI" width="100%"></a>
+
+### [BeagleI](https://beaglei.com)
+AI content and visibility for small businesses: blogs, social posts and carousels in **7 languages**, SEO and AI-search visibility checks, publishing to WordPress and social.
+
+- 🧱 **Go + Postgres**, clean layers (domain → ports → services → adapters)
+- 🤖 **Multi-model AI** with fallback, output checks and an eval suite before any model switch
+- 🛡️ Every change passes **tests, security scans and staging** before production
+- ☁️ Cloud Run · Cloud SQL · Next.js on Vercel
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://hushbadger.com"><img src="https://hushbadger.com/og.png" alt="HushBadger" width="100%"></a>
 
 ### [HushBadger](https://hushbadger.com) 🦡
-A free crypto-safety toolkit: check an address, link, message or wallet pop-up before you sign or send. 41 tools in 7 languages, no sign-up, no tracking, and most checks run right in the browser.
+Check an address, link, message or wallet pop-up **before you sign or send**. **41 free tools**, 7 languages, no sign-up, no tracking.
 
-- **Before you sign:** signature and transaction decoders, phishing link and scam message checkers, look-alike address detection
-- **On-chain checks:** wallet health score, token approvals, address poisoning, drain explainer, token and site risk, across Ethereum, BNB Chain, Polygon, Base, Arbitrum, Optimism, Solana, Bitcoin and Tron
-- **For developers:** signature verifier, raw transaction and event log decoders, ABI encoder, hashes
-- **Stack:** Astro + Preact, a Cloudflare Worker proxy with caching and provider fallback, Cloudflare Pages
+- 🔍 Signature and transaction decoders, phishing and scam message checks
+- ⛓️ Wallet health, approvals, address poisoning and drain explainer on **9 networks**, including Ethereum, Solana, Bitcoin and Tron
+- 🧑‍💻 Dev tools: signature verifier, raw tx and event log decoders
+- ⚡ Astro + Preact · Cloudflare Worker proxy with caching and fallback
 
-## 🛠️ Tools I use
+</td>
+</tr>
+</table>
 
-Go · TypeScript · Next.js · Astro · PostgreSQL · Google Cloud · Cloudflare Workers · Docker · LLM APIs · AI agents and evals
+## 🛠️ Tech I work with
 
-## 📫 Reach me
+<p>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
+<img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/LLM_agents_&_evals-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="LLM agents and evals">
+</p>
 
-- BeagleI: [beaglei.com](https://beaglei.com)
-- HushBadger: [hushbadger.com](https://hushbadger.com)
-- X: [@hdhanera](https://x.com/hdhanera)
+## ⚡ How I like to build
+
+- **Customers first:** judge every feature by whether a real user gets value from it
+- **Quality over speed:** tests, evals and security gates on every change
+- **AI as a teammate:** agents build in parallel, humans decide what ships
+
+## 📫 Say hi
+
+[beaglei.com](https://beaglei.com) · [hushbadger.com](https://hushbadger.com) · [X @hdhanera](https://x.com/hdhanera)
