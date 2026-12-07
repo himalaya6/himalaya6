@@ -4,10 +4,10 @@
 
 ### Lead Software Engineer · I build AI products people actually use
 
-Building **[BeagleI](https://beaglei.com)** (AI content and search visibility for small businesses) and **[HushBadger](https://hushbadger.com)** (free crypto-scam checker).<br>
+Building **[Beaglei](https://beaglei.com)** (AI content and search visibility for small businesses) and **[HushBadger](https://hushbadger.com)** (free crypto-scam checker).<br>
 Based in Canada 🇨🇦 · shipping with AI agents, guarded by tests and evals.
 
-<a href="https://beaglei.com"><img src="https://img.shields.io/badge/BeagleI-live-F5B700?style=for-the-badge&logo=googlechrome&logoColor=black" alt="BeagleI"></a>
+<a href="https://beaglei.com"><img src="https://img.shields.io/badge/Beaglei-live-F5B700?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Beaglei"></a>
 <a href="https://hushbadger.com"><img src="https://img.shields.io/badge/HushBadger-live-7C5CFF?style=for-the-badge&logo=shield&logoColor=white" alt="HushBadger"></a>
 <a href="https://x.com/hdhanera"><img src="https://img.shields.io/badge/@hdhanera-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @hdhanera"></a>
 <a href="https://www.linkedin.com/in/himalaya-dhanera-516b8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -22,9 +22,9 @@ Based in Canada 🇨🇦 · shipping with AI agents, guarded by tests and evals.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://beaglei.com"><img src="https://beaglei.com/static/og.png" alt="BeagleI" width="100%"></a>
+<a href="https://beaglei.com"><img src="https://beaglei.com/static/og.png" alt="Beaglei" width="100%"></a>
 
-### [BeagleI](https://beaglei.com)
+### [Beaglei](https://beaglei.com)
 *🐶 Named after my beagle, Dexter.*
 
 AI content and visibility for small businesses: blogs, social posts and carousels in **7 languages**, SEO and AI-search visibility checks, publishing to WordPress and social.
