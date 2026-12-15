@@ -4,9 +4,10 @@
 
 ### Lead Software Engineer · 8 years of experience
 
-Building **[Beaglei](https://beaglei.com)** (AI content and search visibility for small businesses) and **[HushBadger](https://hushbadger.com)** (free crypto-scam checker).<br>
+Building **[MulliganDB](https://mulligandb.com)** (undo for Postgres when AI agents get it wrong), **[Beaglei](https://beaglei.com)** (AI content and search visibility for small businesses) and **[HushBadger](https://hushbadger.com)** (free crypto-scam checker).<br>
 Based in Canada 🇨🇦
 
+<a href="https://mulligandb.com"><img src="https://img.shields.io/badge/MulliganDB-private_beta-2F855A?style=for-the-badge&logo=postgresql&logoColor=white" alt="MulliganDB"></a>
 <a href="https://beaglei.com"><img src="https://img.shields.io/badge/Beaglei-live-F5B700?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Beaglei"></a>
 <a href="https://hushbadger.com"><img src="https://img.shields.io/badge/HushBadger-live-7C5CFF?style=for-the-badge&logo=shield&logoColor=white" alt="HushBadger"></a>
 <a href="https://x.com/hdhanera"><img src="https://img.shields.io/badge/@hdhanera-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @hdhanera"></a>
@@ -17,6 +18,16 @@ Based in Canada 🇨🇦
 ---
 
 ## 🚀 What I'm building
+
+### [MulliganDB](https://mulligandb.com) · private beta
+**Undo for your Postgres database.** Let AI agents work on your data, and undo only what they get wrong.
+
+- ⏪ **Undo one agent's run**, and keep the changes people made since
+- ✋ **Approval:** on the tables you choose, an agent's changes wait until a person says yes
+- 🧾 Records who changed what, with a history that shows if someone tampers with it
+- 🔒 Everything stays in your own database. Works with Supabase and Postgres 14 or newer
+
+**Want to try it?** Join the beta at [mulligandb.com](https://mulligandb.com).
 
 <table>
 <tr>
@@ -70,4 +81,4 @@ Check an address, link, message or wallet pop-up **before you sign or send**. **
 
 ## 📫 Say hi
 
-[beaglei.com](https://beaglei.com) · [hushbadger.com](https://hushbadger.com) · [X @hdhanera](https://x.com/hdhanera) · [LinkedIn](https://www.linkedin.com/in/himalaya-dhanera-516b8)
+[mulligandb.com](https://mulligandb.com) · [beaglei.com](https://beaglei.com) · [hushbadger.com](https://hushbadger.com) · [X @hdhanera](https://x.com/hdhanera) · [LinkedIn](https://www.linkedin.com/in/himalaya-dhanera-516b8)
