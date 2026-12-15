@@ -31,7 +31,7 @@ Based in Canada 🇨🇦
 ### [MulliganDB](https://mulligandb.com) · private beta
 **Undo for your Postgres database.** Let AI agents work on your data, and undo only what they get wrong.
 
-🏆 Grew out of [Time Machine](https://github.com/himalaya6/time-machine), my project that placed **10th at Supabase Builder Day Toronto** (December 2026).
+🏆 Grew out of [Time Machine](https://github.com/himalaya6/time-machine), my project that placed **[10th of 85 at Supabase Builder Day Toronto](https://supabase.com/builderday/city/toronto/p/supabase-time-machine)** (December 2026).
 
 - ⏪ **Undo one agent's run**, and keep the changes people made since
 - ✋ **Approval:** on the tables you choose, an agent's changes wait until a person says yes
